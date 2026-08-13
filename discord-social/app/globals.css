@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0E0F1A;
+  background-image:
+    radial-gradient(circle at 15% 0%, rgba(88, 101, 242, 0.12), transparent 40%),
+    radial-gradient(circle at 85% 20%, rgba(67, 217, 173, 0.08), transparent 35%);
+  color: #EDEDF5;
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { background: #2A2C42; border-radius: 999px; }
+
+.focus-ring:focus-visible {
+  outline: 2px solid #828CFF;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
